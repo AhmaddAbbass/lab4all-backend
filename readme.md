@@ -3,6 +3,7 @@
 **Status:** Deployed. Local dev supported via `serverless-offline`.
 **Free Mode:** Implemented as an MVP/PoC in the backend — **works** but still needs broader testing and full FE integration.
 
+**Update (August 2025):** Lab4All won first place among 20 competing teams in the AUB–Amazon Industry Program 4.0, recognizing its innovative approach to making hands-on science education more accessible.
 ---
 
 ## What is Lab4All?
